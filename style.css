@@ -1,0 +1,149 @@
+
+.topbar {
+    background-color: #222f3e;
+}
+
+.logo-amazon {
+    width: 139px;
+    margin-bottom: 24px;
+    margin-left: 24px;
+    margin-top: 16px;
+    margin-right: 24px;
+}
+
+.nav-bar {
+    background-color: #354758;
+    height: 20px;
+    padding: 10px;
+    
+}
+
+header span {
+   color: white;
+   margin-left: 2rem;
+   margin-right: 1rem;
+}
+
+ body {
+        
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: lightgray;
+      }
+
+.orange {
+    background-color: #f56600;
+    width: 90%;
+    margin: auto;
+    margin-top: 30px;
+    height: 20px;
+    text-align: center;
+    color: white;
+    padding: 10px;
+
+}
+
+.christmas {
+    width: 100%;
+    text-align: center;
+    position: relative;
+    margin-top: 20px;
+    color: white;
+    display: inline-block;
+}
+
+.title {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+div h3 {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 15px;
+}
+
+.gift-section {
+  max-width: 1240px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #fff;
+}
+
+.gift-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.gift-header h2 {
+  font-size: 20px;
+}
+
+.gift-header a {
+  color: #007185;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+
+.gift-cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  flex: 1;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #eee;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card2 img {
+  width: 86%;
+  object-fit: cover;
+  display: block;
+  margin: auto;
+}
+
+figcaption {
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.nav-bar-b {
+    background-color: #354758;
+    height: 20px;
+    padding: 10px;
+    color: white;
+    text-align: center;
+    
+}
+
+.nav-bar-b a {
+    color: white;
+}
+
+.botton {
+  background-color: #222f3e;
+  text-align: center;
+}
+
+.logo-botton {
+  height: 40px;
+  padding: 25px;
+}
